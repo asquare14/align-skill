@@ -1,0 +1,19 @@
+LICENSE
+  s_152dce2abb3177::t_ebcad98f9699ed 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "50a047339674baac5845514b8656b0fb7bd81e6d",
+  "prompts": {},
+  "sessions": {
+    "s_152dce2abb3177": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "778789a3-8343-499d-bae4-460022d84fdd",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Atibhi <atibhi.a@gmail.com>"
+    }
+  }
+}
