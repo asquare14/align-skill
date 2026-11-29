@@ -1,0 +1,21 @@
+README.md
+  s_7d427364a751da::t_11d8dffc2b7d37 1-40
+align/SKILL.md
+  s_7d427364a751da::t_d8788656f7056f 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e97245a7165ad1bff34fdfac388e4bdabb8a6807",
+  "prompts": {},
+  "sessions": {
+    "s_7d427364a751da": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b7f9cc34-66a5-4bd3-9897-bedcb4a63ffc",
+        "model": "unknown"
+      },
+      "human_author": "Atibhi <atibhi.a@gmail.com>"
+    }
+  }
+}
