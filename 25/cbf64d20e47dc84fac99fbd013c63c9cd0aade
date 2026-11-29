@@ -1,0 +1,19 @@
+README.md
+  s_152dce2abb3177::t_feec5befab43a0 21,24,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "25cbf64d20e47dc84fac99fbd013c63c9cd0aade",
+  "prompts": {},
+  "sessions": {
+    "s_152dce2abb3177": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "778789a3-8343-499d-bae4-460022d84fdd",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Atibhi <atibhi.a@gmail.com>"
+    }
+  }
+}
