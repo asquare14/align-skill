@@ -18,15 +18,13 @@ your go-ahead before any planning or coding.
 
 ## Install
 
-Copy the `align` folder into your Claude Code skills directory:
+One command downloads the skill into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/asquare14/align-skill.git
+mkdir -p ~/.claude/skills/align && curl -fsSL https://raw.githubusercontent.com/asquare14/align-skill/main/align/SKILL.md -o ~/.claude/skills/align/SKILL.md
 ```
 
-```bash
-cp -r align-skill/align ~/.claude/skills/
-```
+Then start a new Claude Code session.
 
 ## Use
 
